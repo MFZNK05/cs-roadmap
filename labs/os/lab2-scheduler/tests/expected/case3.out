@@ -1,0 +1,4 @@
+GANTT AABBAABBAABB
+JOB A arrival=0 completion=10 turnaround=10 response=0
+JOB B arrival=0 completion=12 turnaround=12 response=2
+AVG turnaround=11.00 response=1.00

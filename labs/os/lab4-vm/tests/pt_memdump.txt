@@ -1,0 +1,9 @@
+# Toy physical memory for pagetable_sim.py known-answer test.
+# Page directory lives in physical page 100.
+PDBR 100
+100:0=0x82
+100:1=0x87
+100:3=0x85
+2:0=0xE0
+5:15=0x97
+7:2=0x8A

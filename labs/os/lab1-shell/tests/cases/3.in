@@ -1,0 +1,2 @@
+echo hi > out.tmp
+cat out.tmp

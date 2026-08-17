@@ -1,0 +1,2 @@
+Pretend this is a PNG. It exists so the test suite has a file with a
+non-HTML extension and a known byte count for Content-Length checks.
