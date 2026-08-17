@@ -18,6 +18,7 @@ Week 29: design docs
 - Each doc: 90 min timed, then 30 min self-review against DDIA index
 
 Week 30: deploy
+- Container internals first: `labs/os/lab8-container` (tinyctr: namespaces, rootfs, cgroups v2 in Go). One weekend. Do it BEFORE the k8s work below so pods are not magic. Also fine to pull earlier as Go warmup before Phase 10's 6.824 labs
 - kind or minikube local cluster
 - Deploy own artifacts: HTTP server (Phase 8) + KV store (Phase 7) behind a Service, 3 replicas, liveness/readiness probes, resource limits
 - Kill pods mid-request, watch behavior, one-page writeup: what k8s gave for free vs what the app had to handle (idempotency, retries, connection draining)

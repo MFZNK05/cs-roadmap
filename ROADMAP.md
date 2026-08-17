@@ -32,7 +32,7 @@
 | 17-19 | Networks depth | [phases/p8-networks-depth.md](phases/p8-networks-depth.md) | `labs/networks/lab1` full, `lab2-http-server`, `lab3-ebpf-sniffer` |
 | 20-22 | Concurrency depth | [phases/p9-concurrency-depth.md](phases/p9-concurrency-depth.md) | `labs/os/lab5` to `lab7` |
 | 23-28 | Distributed depth | [phases/p10-distributed-depth.md](phases/p10-distributed-depth.md) | `labs/distributed/` (MIT 6.824) |
-| 29-30 | HLD consolidation | [phases/p11-hld-consolidation.md](phases/p11-hld-consolidation.md) | `labs/hld/` design docs + k8s deploys |
+| 29-30 | HLD consolidation | [phases/p11-hld-consolidation.md](phases/p11-hld-consolidation.md) | `labs/hld/` design docs, `labs/os/lab8-container`, k8s deploys |
 
 ## Parallel LLD track (whole run)
 
