@@ -10,6 +10,7 @@
 | yes | Coulouris 5e | reference for theory DDIA compresses: ch 14 (time, logical clocks), ch 15 (coordination/consensus), ch 18 (replication) |
 | free | MIT 6.824: https://pdos.csail.mit.edu/6.824/ | labs 1-3, in Go |
 | free | Papers: MapReduce, GFS, Raft (raft.github.io, read FULLY), Dynamo, Kafka design doc | after matching DDIA chapter |
+| free | Optional second round: Bigtable, Spanner, ZooKeeper, Chubby, LSM-tree | only if hungry after core 5 |
 
 ## Plan
 
@@ -25,7 +26,9 @@ Weeks 25-27: consensus core
 
 Week 28: apply
 - DDIA ch 10-12 (batch, stream, future) faster read. Kafka design doc after ch 11
+- Message queue hands-on (~3 hr): local Kafka or Redpanda via docker. Topic with 3 partitions, produce/consume, two consumer groups, kill a consumer mid-stream, watch rebalance and offset behavior. Map every observation back to DDIA ch 11 terms
 - Lab: 6.824 Lab 3 KV service on Raft (if Raft took 3 full weeks, this becomes stretch)
+- Optional weekend lab: `labs/dbms/lab3-minimq`, build a mini message queue on the kv-wal foundations (append-only log segments, consumer offsets, ack + redelivery)
 
 ## Done when
 

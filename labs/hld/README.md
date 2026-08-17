@@ -15,6 +15,16 @@ Pass 2 (Phase 11, weeks 29-30):
 
 Plus cold redos of Xu chapters (KV store, news feed) compared against pass-1 attempts.
 
+## Extended practice pool (AlgoMaster problem list, post-roadmap reps)
+
+After week 30, one per week keeps the muscle. Ordered by value for entry-level SDE:
+
+Easy: distributed cache, distributed KV store, authentication system, load balancer, CDN.
+Medium: notification service, distributed job scheduler, Twitter, WhatsApp, rate limiter, distributed message queue (Kafka-shaped), analytics platform (metrics + logging, nisb-inspect adjacent), payment system.
+Hard: web crawler at scale, Dropbox, S3-style cloud storage, distributed locking service, Uber, Google Docs (OT/CRDT rabbit hole, only if curious).
+
+Same protocol: template, 90 min, self-review, mistakes.md entry.
+
 ## Rules
 
 - Attempt BEFORE reading any reference solution. Always.

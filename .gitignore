@@ -1,0 +1,9 @@
+*.o
+*.so
+*.ko
+*.mod*
+*.cmd
+modules.order
+Module.symvers
+__pycache__/
+tests/tmpdata/
